@@ -64,5 +64,117 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Scratcher is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://scratcher.io/
+Scratcher lets anyone create scratch cards, spin‑the‑wheels and quizzes for websites, newsletters or shops in minutes. No technical skills are required – AI and real people assist in building and improving campaigns, offering interactive formats, prize integrations, and GDPR‑compliant data handling across worldwide markets.
+
+**Areas:** Gamification · Marketing · Lead Generation · Customer Engagement · Interactive Campaigns · AI Assistant
+
+## Scratcher on APIs.io
+
+Everything profiled for Scratcher is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/scratcher-io/](https://apis.io/providers/scratcher-io/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Scratcher API](https://apis.io/apis/scratcher-io/scratcher-io-api/) — Scratcher API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-28); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Scratcher Io Webhooks](https://apis.io/asyncapis/scratcher-io/scratcher-io-webhooks/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Scratcher API Rules](https://apis.io/rules/scratcher-io/scratcher-io-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Scratcher Domain Security](https://apis.io/security/scratcher-io/scratcher-io-domain-security/)
+- [Scratcher Trust Center](https://apis.io/security/scratcher-io/scratcher-io-trust-center/)
+- [Scratcher Vulnerability Disclosure](https://apis.io/security/scratcher-io/scratcher-io-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Scratcher Plans Pricing](https://apis.io/plans/scratcher-io/scratcher-io-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://scratcher.io/)
+- [Getting started](https://scratcher.io/help/getting-started)
+- [Sign up](https://scratcher.io/blog/signup-form-fields)
+- [Support](https://scratcher.io/help)
+- [Blog](https://scratcher.io/blog)
+- [Security](https://scratcher.io/security)
+- [Compliance](https://scratcher.io/security)
+- [Terms of service](https://scratcher.io/terms)
+
+## API Evangelist rating
+
+**Kin Score 48.9** — developing · rubric 0.30.0 · scored 2026-12-28
+
+| Facet | Score |
+|---|---|
+| Discoverability | 81.7 |
+| Contract quality | 49.1 |
+| Contract governance | 79.1 |
+| Operational transparency | 16.7 |
+| Developer ergonomics | 19.0 |
+| Access clarity | 54.9 |
+
+**Agent readiness 40.8** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | verified |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | signal |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 31.4** — AI & Biometrics
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/scratcher-io/](https://apis.io/providers/scratcher-io/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Scratcher: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/scratcher-io/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
